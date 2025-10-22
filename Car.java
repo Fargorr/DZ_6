@@ -8,7 +8,7 @@ public class Car {
 	private int price;
 	private int regnum;
 
-	public car(int id, String brand, String model, int year, String color, int price, int regnum) {
+	public Car(int id, String brand, String model, int year, String color, int price, int regnum) {
 		
 		this.id = id;
 		this.brand = brand;
@@ -50,7 +50,7 @@ public class Car {
         }
 //Price
         public int getPrice() {
-                return Price;
+                return price;
         }
 
         public void setPrice(int Price) {
