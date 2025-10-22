@@ -18,6 +18,7 @@ public class Car {
 		this.price = price;
 		this.regnum = regnum;
 	}
+
 //Id
 	public int getId() {
 		return id;
