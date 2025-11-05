@@ -1,14 +1,14 @@
 
 
-public Cache<T> {
+public class Cache<T> {
 	
 	private int maxSize;
-	private final T[] elements;
+	private final Object[] elements;
 	private int count;
 
 	public Cache(int maxSize) {
 		this.maxSize = maxSize;
-		this.elements = new T[maxSize];
+		this.elements = new Object[maxSize];
 		this.count = 0;
 	}
 	
@@ -24,7 +24,30 @@ public Cache<T> {
 		}
 	}
 	
-
-
-
+	public boolean remove(T element) {
+		int temp = maxSize;
+		for (int i = 0; i < maxSize; i++) {
+			if (elements[i] == element) {
+				temp = i;
+			}
+		}
+		if (temp != maxSize) {
+			for (int i = temp; i < maxSize-1; i++) {
+				elements[i] = elements[i+1];
+			}
+			elements[maxSize-1] = null;
+			count--;
+		} else {
+			return false;
+		}
+		return true;
+		
+	}
+	public void okak() {
+		for (int i = 0; i < maxSize; i++) {
+			System.out.println(elements[i] + " ");
+		}
+	}	
 }
+
+
