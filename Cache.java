@@ -43,6 +43,17 @@ public class Cache<T> {
 		return true;
 		
 	}
+
+	public boolean exists(T element) {
+		for (int i = 0; i < maxSize; i++) {
+			if (elements[i] == element) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+
 	public void okak() {
 		for (int i = 0; i < maxSize; i++) {
 			System.out.println(elements[i] + " ");
