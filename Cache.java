@@ -70,11 +70,21 @@ public class Cache<T> {
 		return null;
 	}
 
+	public T getItemByIndex(int index) {
+		if (index >= maxSize || index < 0) { 
+			return null;
+		} else if (elements[index] == null) {
+			return null;
+		} else {
+			return (T)elements[index];
+		}
+	}
+
 
 
 	public void okak() {
 		for (int i = 0; i < maxSize; i++) {
-			System.out.println(elements[i] + " ");
+			System.out.print(elements[i] + " ");
 		}
 	}
 	
