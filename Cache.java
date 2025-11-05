@@ -53,12 +53,32 @@ public class Cache<T> {
 		return false;
 	}
 
+	public T getFirst() {
+		if (elements[0] != null) { 
+			return (T)elements[0];
+		} else {
+			return null;
+		}	
+	}
+
+	public T getLast() {
+		for (int i = maxSize-1; i >= 0; i--) {
+			if (elements[i] != null) {
+				return (T)elements[i];
+			}
+		}
+		return null;
+	}
+
+
 
 	public void okak() {
 		for (int i = 0; i < maxSize; i++) {
 			System.out.println(elements[i] + " ");
 		}
-	}	
+	}
+	
+		
 }
 
 
